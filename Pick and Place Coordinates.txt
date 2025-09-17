@@ -1,0 +1,47 @@
+1) Home Calibration
+	Home:		X: -1.74, 	Y:73.46, 	Z: 0.00
+
+2) N1 on Bottom Cam 1
+			X: -150.64, 	Y: 24.38, 	Z: 0.00
+
+3) N2 on Bottom Cam 1
+			X: -180.08, 	Y: 24.23, 	Z: 0.00
+
+4) N2 on Bottom Cam 2
+			X: -150.78, 	Y: 24.40, 	Z: 0.00
+
+
+5) Top Cam for Target Placement Point
+			X: -33.90, 	Y: 69.08, 	Z: 0.00
+
+6) N1 Down on Contact Target
+			X: -64.48, 	Y: 74.42, 	Z: -13.82
+
+7) N2 Down on Contact Target
+			X: -94.10, 	Y: 75.12, 	Z: 13.93
+	=> Balanced Height: 0.05
+
+8) N1 on Nozzle Holder Right Point
+			X: -240.37, 	Y: 230.40,	Z: -9.32
+
+9) N2 on Nozzle Holder Right Point
+			X: -269.86, 	Y: 230.20,	Z: 9.32
+
+10) Top Cam on Nozzle Holder M1:	
+			X: -209.44,	Y: 224.42,	Z: -9.32
+
+11) Top Cam on Nozzle Holder M2:
+			X: -306.52,	Y: 226.62,	Z: -10
+
+
+12) Nozzle Holder Position (1):
+P1			X: 218.21	Y: 239.94,	Z: 0.00
+P2			X: 218.44	Y: 224.62,	Z: -17.50
+
+
+16) Nozzle Holder Position (5):
+P1			X: 298.21	Y: 227.64,	Z: -0.00
+P2			X: 298.31	Y: 241.34,	Z: -17.50
+
+
+ 
